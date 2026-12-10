@@ -14,7 +14,7 @@
 
     # custom packages
     ./packages/kde-reimage.nix
-    ./packages/numera.nix
+    ./packages/numara.nix
 
 
     # <home-manager/nixos>
