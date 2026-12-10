@@ -47,7 +47,8 @@ let
     desktopName = "Numara";
     comment = "Notepad calculator";
     exec = "numara";
-    categories = [ "Utility" "Calculator" ];
+    icon = "accessories-calculator";   # added
+    categories = [ "Utility" ];        # removed "Calculator"
   };
 in
 {
