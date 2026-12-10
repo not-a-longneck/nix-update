@@ -14,6 +14,8 @@
 
     # custom packages
     ./packages/kde-reimage.nix
+    ./packages/kde-numera.nix
+
 
     # <home-manager/nixos>
     "${(builtins.fetchTarball {
