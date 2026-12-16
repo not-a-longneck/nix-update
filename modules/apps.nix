@@ -54,6 +54,9 @@
     kdePackages.kdegraphics-thumbnailers # image and PDF thumbnails
     kdePackages.taglib                   # audio file metadata
 
+    ### FULL APPS
+    bambu-studio
+
     ### Custom scripts
     # (writeShellScriptBin "obs-convert" (builtins.readFile ./scripts/obs-convert.sh))
 
