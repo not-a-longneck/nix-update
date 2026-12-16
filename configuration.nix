@@ -341,12 +341,16 @@ programs.zsh = {
   };
 };
 
-# this will just make it so i can use colorful tools like htop over ssh
+
 programs.ssh.extraConfig = ''
+  # Specific for SSH into router
+  Host 192.168.1.1
+    IPQoS none
+
+  # Allow colorful tools like htop over SSH
   Host *
     SetEnv TERM=xterm-256color
 '';
-
 
 
 
@@ -401,11 +405,7 @@ programs.ssh.extraConfig = ''
   # NETWORKING
   # ============================================================
 
-  # This is specific for SSH into ASUS router
-  programs.ssh.extraConfig = ''
-    Host 192.168.1.1
-      IPQoS none
-  '';
+
 
   # ============================================================
   # VIRTUALISATION
