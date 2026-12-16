@@ -249,7 +249,12 @@ services.xserver.xkb = {
 
 fonts.fontDir.enable = true;
 
-  
+#sync fonts to home folder so apps like bambu can use them
+system.activationScripts.syncUserFonts = ''
+  mkdir -p /home/hjalte/.fonts
+  find -L /run/current-system/sw/share/X11/fonts -type f \( -iname "*.ttf" -o -iname "*.otf" \) -exec cp -u {} /home/hjalte/.fonts/ \;
+  chown -R hjalte:users /home/hjalte/.fonts
+'';
 
 
 # ============================================================
