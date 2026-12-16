@@ -336,6 +336,12 @@ programs.zsh = {
   };
 };
 
+# this will just make it so i can use colorful tools like htop over ssh
+programs.ssh.extraConfig = ''
+  Host *
+    SetEnv TERM=xterm-256color
+'';
+
 
 
 
