@@ -35,6 +35,7 @@
     wget
     whois          # includes mkpasswd
     yt-dlp
+    kitty  
 
     ### System / Runtimes / Libraries
     cifs-utils     # Unraid/SMB shares
